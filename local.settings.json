@@ -1,0 +1,20 @@
+{
+  "IsEncrypted": true,
+  "Values": {
+    "AzureWebJobsStorage": "",
+    "FUNCTIONS_WORKER_RUNTIME": "",
+    "OPENWATER_API_URL": "",
+    "OPENWATER_CLIENT_KEY": "",
+    "OPENWATER_API_KEY": "",
+    "SF_LOGIN_URL": "",
+    "SF_USERNAME": "",
+    "SF_PASSWORD": "",
+    "SF_TOKEN_URL": "",
+    "SF_SECURITY_TOKEN": "",
+    "SF_CLIENT_ID": "",
+    "SF_CLIENT_SECRET": "",
+    "targetEmail": ""
+  },
+  "ConnectionStrings": {},
+  "Host": {}
+}
